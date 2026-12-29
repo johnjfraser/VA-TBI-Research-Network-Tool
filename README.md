@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/36969927/README.md)
-# VA-TBI-Network-Tool
+# VA-TBI-Research-Network-Tool
 
 The **US Department of Veterans Affairs (VA) Traumatic Brain Injury (TBI) Research MeSH Dual-Layer Network Tool** (`VA_TBI_ Network_Tool.html`) was developed to characterize enterprise-wide research aimed at improving health and health-related quality of life in Veterans with TBI, map research expertise, and identify opportunities for collaboration across the VA enterprise.
 
